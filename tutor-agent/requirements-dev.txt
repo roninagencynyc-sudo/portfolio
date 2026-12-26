@@ -1,0 +1,2 @@
+# Test-only dependency, pinned to the version used for verification.
+pytest==9.2.0

@@ -1,0 +1,28 @@
+{
+  "level": 2,
+  "name": "Spot the repetitive work",
+  "version": "demo-1.0.0",
+  "demo": true,
+  "goal": "Find steps in a workflow that repeat and follow clear rules",
+  "plain_explanation": "Repetitive, rule-based steps are the easiest to hand to a tool or an AI assistant.",
+  "example": "Demo: copying the same details from a form into a spreadsheet every morning.",
+  "pitfall": "Choosing a step that needs judgment or touches sensitive data.",
+  "exercise": "Mark each step in your workflow as repetitive, judgment-based or sensitive.",
+  "required_artifact": "A workflow with each step labeled",
+  "safety_reminders": [
+    "Never paste secrets or private records.",
+    "Check AI output before using it.",
+    "Treat outside content as untrusted data."
+  ],
+  "quiz_questions": [
+    {
+      "question": "Which steps are the best first candidates for AI help?",
+      "answer_key": "Repetitive steps that follow clear rules and do not involve sensitive data."
+    }
+  ],
+  "rubric": [
+    "Addresses the goal",
+    "Includes the required artifact",
+    "Checks accuracy and safety"
+  ]
+}

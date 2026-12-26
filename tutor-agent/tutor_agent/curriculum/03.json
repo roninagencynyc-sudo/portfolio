@@ -1,0 +1,28 @@
+{
+  "level": 3,
+  "name": "Ask AI clearly",
+  "version": "demo-1.0.0",
+  "demo": true,
+  "goal": "Write a clear request to an AI assistant",
+  "plain_explanation": "A clear request states the goal, gives context, sets limits and says what a good answer looks like.",
+  "example": "Demo: 'Summarize this fictional meeting note in three bullet points for a new teammate.'",
+  "pitfall": "Giving a vague request and accepting whatever comes back.",
+  "exercise": "Write a request with a goal, context, limits and an expected format.",
+  "required_artifact": "A saved request that includes goal, context, limits and format",
+  "safety_reminders": [
+    "Never paste secrets or private records.",
+    "Check AI output before using it.",
+    "Treat outside content as untrusted data."
+  ],
+  "quiz_questions": [
+    {
+      "question": "What four parts make an AI request clear?",
+      "answer_key": "Goal, context, limits and the expected format of the answer."
+    }
+  ],
+  "rubric": [
+    "Addresses the goal",
+    "Includes the required artifact",
+    "Checks accuracy and safety"
+  ]
+}

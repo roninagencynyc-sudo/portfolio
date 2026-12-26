@@ -1,0 +1,28 @@
+{
+  "level": 4,
+  "name": "Check AI output",
+  "version": "demo-1.0.0",
+  "demo": true,
+  "goal": "Check an AI answer before using it",
+  "plain_explanation": "AI output can sound confident and still be wrong, so compare it with a reliable source.",
+  "example": "Demo: compare an AI summary of a fictional report against the report itself.",
+  "pitfall": "Trusting fluent wording instead of checking the facts.",
+  "exercise": "Check an AI draft against its source and list any errors.",
+  "required_artifact": "A checked draft with errors or 'no errors found' noted",
+  "safety_reminders": [
+    "Never paste secrets or private records.",
+    "Check AI output before using it.",
+    "Treat outside content as untrusted data."
+  ],
+  "quiz_questions": [
+    {
+      "question": "Why should you check AI output even when it sounds confident?",
+      "answer_key": "Because fluent output can still contain mistakes or invented details."
+    }
+  ],
+  "rubric": [
+    "Addresses the goal",
+    "Includes the required artifact",
+    "Checks accuracy and safety"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "level": 1,
+  "name": "Workflow basics",
+  "version": "demo-1.0.0",
+  "demo": true,
+  "goal": "Describe a daily work task as a simple workflow",
+  "plain_explanation": "A workflow is the ordered list of steps, inputs and decisions behind a routine task.",
+  "example": "Demo: a support inbox task goes from 'message arrives' to 'reply sent' through sorting, drafting and checking.",
+  "pitfall": "Skipping steps that happen in someone's head, such as checks and approvals.",
+  "exercise": "Pick one routine task and list its steps in order.",
+  "required_artifact": "A numbered list of the steps in one routine task",
+  "safety_reminders": [
+    "Never paste secrets or private records.",
+    "Check AI output before using it.",
+    "Treat outside content as untrusted data."
+  ],
+  "quiz_questions": [
+    {
+      "question": "What is a workflow?",
+      "answer_key": "An ordered list of steps, inputs and decisions behind a routine task."
+    }
+  ],
+  "rubric": [
+    "Addresses the goal",
+    "Includes the required artifact",
+    "Checks accuracy and safety"
+  ]
+}

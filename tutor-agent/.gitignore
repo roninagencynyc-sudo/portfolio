@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+.secrets/
+credentials*.json
+
+# Local runtime data, learner records, progress logs, audit logs, exports
+data/
+local_data/
+learner_data/
+.local-data/
+clients/
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+*.log
+exports/
+certificates/
+*.pdf
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.venv/
+venv/
+
+# OS files
+.DS_Store

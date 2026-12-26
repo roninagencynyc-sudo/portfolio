@@ -1,0 +1,28 @@
+{
+  "level": 5,
+  "name": "Share a safe workflow",
+  "version": "demo-1.0.0",
+  "demo": true,
+  "goal": "Explain an improved workflow and its safety limits to a teammate",
+  "plain_explanation": "A good handoff explains what changed, how it was checked and what must never be shared.",
+  "example": "Demo: a one-page note describing a new drafting step, its review check and a rule against pasting private records.",
+  "pitfall": "Sharing a workflow without saying where a human must review it.",
+  "exercise": "Write a short handoff note for your improved workflow.",
+  "required_artifact": "A short handoff note with the change, the check and the safety limits",
+  "safety_reminders": [
+    "Never paste secrets or private records.",
+    "Check AI output before using it.",
+    "Treat outside content as untrusted data."
+  ],
+  "quiz_questions": [
+    {
+      "question": "What should a workflow handoff always include?",
+      "answer_key": "What changed, how it was checked and the safety limits, including where a human reviews it."
+    }
+  ],
+  "rubric": [
+    "Addresses the goal",
+    "Includes the required artifact",
+    "Checks accuracy and safety"
+  ]
+}
