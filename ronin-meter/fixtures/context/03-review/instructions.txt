@@ -1,0 +1,1 @@
+REVIEW verify artifact digest and projected fields against synthetic oracle before release.

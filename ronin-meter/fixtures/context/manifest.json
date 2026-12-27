@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "files": {
+    "01-intake/instructions.txt": "ef6e0d27deaf8b16d4792ec802b62122346985b14f099e9f54ea6e25f849ffeb",
+    "02-build/instructions.txt": "dbb5606a87e897a1b476311b471e10577ca669012c8c40c9d754f47c78ab3cdb",
+    "03-review/instructions.txt": "1c8870bfe59b51a0518945920a1d95b0a2a897c28b607342605570182276ef01",
+    "reference/irrelevant.txt": "0a5dc1767c2755d9c5f411a36fd0c433b1dfaece3a1b650435f19fdfcfadb97f",
+    "reference/schema.txt": "96e3f8cb9dcbf840c2ca6234769fb0b07f5e66642e0c9af9d4166413042ee6f1"
+  },
+  "stages": {
+    "intake": [
+      "01-intake/instructions.txt",
+      "reference/schema.txt"
+    ],
+    "build": [
+      "02-build/instructions.txt",
+      "reference/schema.txt"
+    ],
+    "review": [
+      "03-review/instructions.txt",
+      "reference/schema.txt"
+    ]
+  }
+}

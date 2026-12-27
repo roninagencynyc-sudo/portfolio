@@ -1,0 +1,10 @@
+# Build receipt — December 27, 2026
+**Pre-flight:** Offline educational reconstruction only, portfolio base revision d5b748c. Authorized scope: this new directory, synthetic data, no live providers, publishing, deploy, production edits, or copied private code. Objective: make historical Odin evidence understandable and exercise content-integrity and permission boundaries.
+
+**Sherlocking (PILOT):** Private pilot records and independent historical QA support the workflow, not a fully autonomous factory. Verified media metadata, receipt constraints, and batch hash inventory by read-only inspection. Main risk: a self-asserted QA "pass" or stale approval masquerading as a release authorization. Value: compact local fixture demonstrating exact-account/destination binding, untrusted receipt tamper detection, and human approval separate from technical QA. Do not use real client content. Acceptance gates: demonstration reproducibly rejects altered assets/receipts, changed scope, missing or stale approval, failed QA and additional assets. No actual publication path. Stop on passing local tests or unresolved evidence; independent final portfolio review required separately.
+
+**Ronin execution:** Build a Python standard-library-only illustrative verifier and unit tests, followed by a concise case study. Exact reproduction commands in README. Historical source contents remain private.
+
+**Limits:** The demonstration assumes independent trusted keys and process roles; its HMAC is not human identity or cross-host attestation. It never dispatches and neither integrates nor replaces operational Odin. A code review by another reviewer is needed before claiming independent validation of this new demo.
+
+**Independent challenge and correction:** A reviewer identified equivalent HMAC keys produced by padding short keys with NUL bytes. A regression first reproduced the former bypass. The gate now requires exact 32-byte distinct keys, and the deterministic demo derives separate role-specific 32-byte digests. The new regression and the full suite must pass; independent retest is requested.

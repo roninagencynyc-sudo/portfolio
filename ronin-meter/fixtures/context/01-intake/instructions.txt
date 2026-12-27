@@ -1,0 +1,1 @@
+INTAKE receive synthetic request normalize record identifier and verify requirements before build.
